@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero {
+    position: relative;
+}
+
+.hero-title {
+    position: absolute;
+    top: 50%;
+    left: 42%;
+    transform: translate(-50%, -50%);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: clamp(28px, 4vw, 56px);
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.about-us {
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: stretch;
+    margin: 50px 40px 20px 40px;
+
+}
+
+
+
+.about-us h2 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 34px;
+    color: rgba(52,52,52,0.85);
+
+}
+.about-item{
+    border: 1px;
+    box-shadow: 0 0 25px 1px rgba(135,135,135,0.85);
+    border-radius: 10px;
+    margin: 20px;
+    width: 250px;
+    height: 100px;
+    padding: 15px;
+    color: rgba(44,44,44,0.85);
+    font-family: Calibri;
+}
